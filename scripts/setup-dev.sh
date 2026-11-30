@@ -1,11 +1,11 @@
 docker compose -f docker-compose-dev.yml pull \
-    mqtt \
+    csm-mosquitto-dev \
     csm-frontend-dev \
     csm-postgres-db-dev \
     csm-nginx
 
 docker compose -f docker-compose-dev.yml build \
-    csm-websockets \
+    csm-websockets-dev \
     csm-backend-dev
 
 make install
