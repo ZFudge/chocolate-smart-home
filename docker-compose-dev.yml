@@ -21,7 +21,7 @@ x-environment-variables: &environment-variables
   DB_HOST: csm-postgres-db-dev
   LOG_SUFFIX: -dev
   MQTT_CLIENT_ID: CSM-FASTAPI-SERVER-DEV
-  MQTT_HOST: csm-mqtt-dev
+  MQTT_HOST: csm-mosquitto-dev
   REDIS_HOST: csm-redis-dev
   WEBSOCKETS_STREAM_NAME: csm-websockets-stream-dev
 

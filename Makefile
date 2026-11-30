@@ -130,3 +130,7 @@ shell-ws:
 .PHONY: shell-db
 shell-db:
 	@docker-compose -f docker-compose-dev.yml exec csm-postgres-db-dev sh
+
+.PHONY: prod-build
+prod-build: static
+	docker compose -f docker-compose.yml build
